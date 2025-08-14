@@ -1,0 +1,208 @@
+/*main designs*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #00041f;
+    font-optical-sizing: auto;
+    min-height: 100vh;
+    min-height: 100dvh;
+    padding-top: clamp(32px, 6vh, 96px);
+}
+
+
+li {
+    list-style: none;
+}
+
+/*Navbar*/
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 5px;
+}
+
+.logo {
+    margin-left: 4rem;
+}
+
+.logo_text {
+    color: #fff;
+    font-family: "Pacifico", cursive;
+    font-size: 30px;
+    font-weight: 700;
+    font-style: italic;
+    text-decoration: none;
+}
+
+.nav_link_list {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 3rem;
+    border-radius: 3rem;
+    font-family: "Rethink Sans", sans-serif;
+    background-color: #0a1133;
+    max-width: 800px;
+    /* Let it shrink on smaller screens */
+    padding: 1rem 2rem;
+    /* Space inside instead of fixed height */
+    flex-wrap: wrap;
+    /* Allows wrapping if content is too long */
+}
+
+
+.nav_links {
+    position: relative;
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.3s ease-in-out;
+}
+
+.nav_links::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -3px;
+    /* space below text */
+    width: 0%;
+    height: 2px;
+    background-color: currentColor;
+    transition: width 0.3s ease-in-out;
+}
+
+.nav_links:hover {
+    color: #f0f0f0;
+    font-style: italic;
+    border-radius: 50px;
+}
+
+.nav_links:hover::after {
+    width: 100%;
+}
+
+.div_buttons {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    margin-right: 3rem;
+}
+
+.signup_btn {
+    background-color: #194eff;
+    color: #fff;
+    font-family: "Rethink Sans", sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    width: 120px;
+    height: 50px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    padding: 0.5rem 1rem;
+    transition: all 0.3s ease-in-out;
+}
+
+.login_btn {
+    background-color: #141f59;
+    color: #fff;
+    font-family: "Rethink Sans", sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    width: 120px;
+    height: 50px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    padding: 0.5rem 1rem;
+    transition: all 0.3s ease-in-out;
+}
+
+
+/*Hero*/
+.hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+    margin: 0 auto;
+    margin-top: 6rem;
+}
+
+.hero_h1 {
+    font-family: "Rethink Sans", sans-serif;
+    color: #fff;
+    font-size: 40px;
+    font-weight: 700;
+}
+
+.hero_p {
+    font-family: "Rethink Sans", sans-serif;
+    color: #fff;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.hero_buttons {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    margin-right: 4rem;
+}
+
+.start_btn {
+    background-color: #194eff;
+    color: #fff;
+    font-family: "Rethink Sans", sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    width: 200px;
+    height: 50px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    padding: 0.5rem 1rem;
+    text-wrap: nowrap;
+    transition: all 0.3s ease-in-out;
+}
+
+.work_btn {
+    background-color: #141f59;
+    color: #fff;
+    font-family: "Rethink Sans", sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    width: 200px;
+    height: 50px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    padding: 0.5rem 1rem;
+    text-wrap: nowrap;
+    transition: all 0.3s ease-in-out;
+}
+
+.trust {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.fa-globe {
+    color: #1976d2;
+    font-size: 18px;
+}
+
+.trust_span {
+    font-family: "Courgette", cursive;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 500;
+}
